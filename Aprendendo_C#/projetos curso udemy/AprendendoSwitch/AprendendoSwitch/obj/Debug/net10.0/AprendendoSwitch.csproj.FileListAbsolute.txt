@@ -1,0 +1,14 @@
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.AssemblyInfoInputs.cache
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.AssemblyInfo.cs
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.csproj.CoreCompileInputs.cache
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\bin\Debug\net10.0\AprendendoSwitch.exe
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\bin\Debug\net10.0\AprendendoSwitch.deps.json
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\bin\Debug\net10.0\AprendendoSwitch.runtimeconfig.json
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\bin\Debug\net10.0\AprendendoSwitch.dll
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\bin\Debug\net10.0\AprendendoSwitch.pdb
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.dll
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\refint\AprendendoSwitch.dll
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.pdb
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\AprendendoSwitch.genruntimeconfig.cache
+C:\Users\danie\projeto\projetos curso udemy\AprendendoSwitch\AprendendoSwitch\obj\Debug\net10.0\ref\AprendendoSwitch.dll

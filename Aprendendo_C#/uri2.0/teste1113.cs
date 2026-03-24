@@ -1,0 +1,35 @@
+using System;
+
+class URI {
+
+    static void Main(string[] args) { 
+
+        /**
+         * Escreva a sua solução aqui
+         * Code your solution here
+         * Escriba su solución aquí
+         */
+
+        int x, y;
+
+        string[] vet = Console.ReadLine().Split(' ');
+
+        x = int.Parse(vet[0]);
+        y = int.Parse(vet[1]);
+
+        while ( x != y)
+        {
+            if (x < y)
+            {
+                Console.WriteLine("Crescente");
+            }
+            else
+            {
+                Console.WriteLine("Decrescente");
+            }
+            vet = Console.ReadLine().Split(' ');
+            x = int.Parse(vet[0]);
+            y = int.Parse(vet[1]);
+        }
+    }
+}

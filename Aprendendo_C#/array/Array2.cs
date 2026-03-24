@@ -1,0 +1,21 @@
+using System;
+
+public class array2
+{
+        public static string[] ChangeElement(string[] arr, int index, string newElement) {
+        arr [index] =newElement;
+        return arr;
+        // Write code here
+    }
+
+    public static void Main(string[] args) {
+        string textArray = Console.ReadLine();
+        int index = int.Parse(Console.ReadLine());
+        string newElement = Console.ReadLine();
+        string[] arr = textArray.Split(',');
+        string[] modifiedArr = ChangeElement(arr, index, newElement);
+        for (int i = 0; i < modifiedArr.Length; i++) {
+            Console.Write(modifiedArr[i] + " ");
+        }
+    }
+}
